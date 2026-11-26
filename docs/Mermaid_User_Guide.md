@@ -1,11 +1,11 @@
 ---
 layout: docs
-title: Mermaid Diagrams in GitHub Pages — User Guide
+title: Mermaid Diagrams in GitHub Pages—User Guide
 description: A comprehensive guide to using Mermaid diagrams in your GitHub Pages portfolio site.
 ---
 
 
-## Table of Contents
+## Table of contents
 
 1. [What is Mermaid?](#what-is-mermaid)
 2. [Prerequisites](#prerequisites)
@@ -21,17 +21,17 @@ description: A comprehensive guide to using Mermaid diagrams in your GitHub Page
 
 ## What is Mermaid?
 
-[Mermaid](https://mermaid.js.org/) is a JavaScript-based diagramming and charting tool that renders Markdown-inspired text definitions into diagrams dynamically in the browser. It allows you to create flowcharts, sequence diagrams, Gantt charts, class diagrams, and more — all using simple, human-readable text syntax.
+[Mermaid](https://mermaid.js.org/) is a JavaScript-based diagramming and charting tool that renders Markdown-inspired text definitions into diagrams dynamically in the browser. It allows you to create flowcharts, sequence diagrams, Gantt charts, class diagrams, and more—all using simple, human-readable text syntax.
 
 Place holder for SS
 
-### Why Use Mermaid?
+### Why use Mermaid?
 
-- **Text-based**: Diagrams are defined in plain text, making them easy to version-control with Git.
-- **No external tools needed**: No need for Visio, Draw.io, or image editors — diagrams live alongside your code.
-- **Dynamic rendering**: Diagrams are rendered client-side in the browser, so they're always up to date.
-- **Wide support**: Natively supported in GitHub Markdown, GitLab, Notion, Confluence, and many other platforms.
-- **Lightweight**: No heavy dependencies — just a single JavaScript library.
+- **Text-based**: diagrams are defined in plain text, making them easy to version-control with Git.
+- **No external tools needed**: no need for Visio, Draw.io, or image editors—diagrams live alongside your code.
+- **Dynamic rendering**: diagrams are rendered client-side in the browser, so they're always up to date.
+- **Wide support**: natively supported in GitHub Markdown, GitLab, Notion, Confluence, and many other platforms.
+- **Lightweight**: no heavy dependencies—just a single JavaScript library.
 
 ---
 
@@ -61,9 +61,9 @@ git --version
 
 ---
 
-## Installing Dependencies
+## Installing dependencies
 
-### Step 1: Initialize your GitHub Pages project
+### Step 1: initialize your GitHub Pages project
 
 If you don't already have a GitHub Pages site, create one:
 
@@ -79,11 +79,11 @@ git init
 npm init -y
 ```
 
-### Step 2: Install a static site generator (optional but recommended)
+### Step 2: install a static site generator (optional but recommended)
 
 If you're using a static site generator like Jekyll (GitHub Pages default) or Hugo, install it first.
 
-**For Jekyll (Ruby-based — GitHub Pages default):**
+**For Jekyll (Ruby-based—GitHub Pages default):**
 
 ```bash
 # Install Ruby (if not already installed)
@@ -109,7 +109,7 @@ mkdir -p assets/js assets/css
 touch index.html
 ```
 
-### Step 3: Install a local development server
+### Step 3: install a local development server
 
 ```bash
 # Option A: Using npm
@@ -125,7 +125,7 @@ npm install --save-dev live-server
 
 There are multiple ways to add Mermaid to your GitHub Pages site. Choose the method that best fits your setup.
 
-### Method 1: CDN (Simplest — Recommended)
+### Method 1: CDN (simplest, recommended)
 
 Add the Mermaid script directly to your HTML file via a CDN. No npm install required.
 
@@ -137,7 +137,7 @@ Add the Mermaid script directly to your HTML file via a CDN. No npm install requ
 </script>
 ```
 
-### Method 2: npm install (For Node.js-based projects)
+### Method 2: npm install (for Node.js projects)
 
 ```bash
 # Install Mermaid as a dependency
@@ -157,7 +157,7 @@ import mermaid from 'mermaid';
 const mermaid = require('mermaid');
 ```
 
-### Method 3: Jekyll Plugin (For Jekyll-based GitHub Pages)
+### Method 3: Jekyll plugin (for Jekyll-based GitHub Pages)
 
 Add the following to your `Gemfile`:
 
@@ -178,7 +178,7 @@ plugins:
   - jekyll-mermaid
 ```
 
-### Method 4: Native GitHub Markdown Support
+### Method 4: native GitHub Markdown support
 
 GitHub natively renders Mermaid in `.md` files. Simply use fenced code blocks with the `mermaid` language identifier:
 
@@ -197,7 +197,7 @@ graph TD
 
 After installing Mermaid, you can customize its behavior and appearance.
 
-### Basic Configuration
+### Basic configuration
 
 ```html
 <script type="module">
@@ -242,7 +242,7 @@ After installing Mermaid, you can customize its behavior and appearance.
 </script>
 ```
 
-### Theme Configuration
+### Theme configuration
 
 Mermaid comes with five built-in themes:
 
@@ -280,7 +280,7 @@ mermaid.initialize({
 });
 ```
 
-### Full GitHub Pages HTML Template
+### Full GitHub Pages HTML template
 
 Here's a complete, ready-to-use HTML template:
 
@@ -337,9 +337,9 @@ Here's a complete, ready-to-use HTML template:
 
 ---
 
-## Creating Your First Mermaid Diagram
+## Creating your first Mermaid diagram
 
-### Step 1: Add a diagram container
+### Step 1: add a diagram container
 
 In your HTML file, add a `<div>` (or `<pre>`) with the class `mermaid`:
 
@@ -354,7 +354,7 @@ In your HTML file, add a `<div>` (or `<pre>`) with the class `mermaid`:
 </div>
 ```
 
-### Step 2: Preview locally
+### Step 2: preview locally
 
 ```bash
 # Using live-server
@@ -366,7 +366,7 @@ python3 -m http.server 8000
 
 Open your browser to `http://localhost:8080` (or `8000` for Python) and you should see your diagram rendered.
 
-### Step 3: Deploy to GitHub Pages
+### Step 3: deploy to GitHub Pages
 
 ```bash
 git add .
@@ -377,12 +377,12 @@ git push origin main
 Enable GitHub Pages in your repository settings:
 
 1. Go to **Settings** → **Pages**
-2. Under **Source**, select your branch (e.g., `main`) and folder (e.g., `/ (root)`)
+2. Under **Source**, select your branch (for example, `main`) and folder (for example, `/ (root)`)
 3. Click **Save**
 
-Your site will be live at `https://<username>.github.io/<repo-name>/`.
+Your site is then live at `https://<username>.github.io/<repo-name>/`.
 
-### Example Diagrams
+### Example diagrams
 
 **Flowchart:**
 
@@ -458,7 +458,7 @@ classDiagram
 
 ---
 
-## Diagram Types Reference
+## Diagram types reference
 
 | Diagram Type | Syntax Keyword | Use Case |
 | ------------- | --------------- | ---------- |
@@ -477,9 +477,9 @@ classDiagram
 
 ---
 
-## Best Practices
+## Best practices
 
-### 1. Keep Diagrams Simple and Focused
+### 1. Keep diagrams simple and focused
 
 ``` mermaid
 ✅ DO: One concept per diagram
@@ -488,7 +488,7 @@ classDiagram
 
 Break complex systems into multiple smaller diagrams rather than one overwhelming chart. Each diagram should communicate a single idea clearly.
 
-### 2. Use Meaningful Node IDs and Labels
+### 2. Use meaningful node IDs and labels
 
 ``` mermaid
 ✅ DO:
@@ -504,7 +504,7 @@ graph TD
 
 Descriptive IDs make your diagram source code self-documenting and easier to maintain.
 
-### 3. Choose the Right Diagram Type
+### 3. Choose the right diagram type
 
 - **Flowcharts** → Decision logic, workflows
 - **Sequence diagrams** → API calls, multi-party interactions
@@ -512,20 +512,20 @@ Descriptive IDs make your diagram source code self-documenting and easier to mai
 - **Gantt charts** → Project planning
 - **ER diagrams** → Database design
 
-### 4. Use Consistent Styling
+### 4. Use consistent styling
 
 Apply a single theme across all diagrams on your site for visual consistency. Use the `themeVariables` configuration to match your portfolio's color scheme.
 
-### 5. Add Direction Intentionally
+### 5. Add direction intentionally
 
-- `graph TD` — Top to Down (vertical flow)
-- `graph LR` — Left to Right (horizontal flow)
-- `graph BT` — Bottom to Top
-- `graph RL` — Right to Left
+- `graph TD`—Top to Down (vertical flow)
+- `graph LR`—Left to Right (horizontal flow)
+- `graph BT`—Bottom to Top
+- `graph RL`—Right to Left
 
 Choose the direction that best represents the logical flow of your content.
 
-### 6. Use Subgraphs for Grouping
+### 6. Use subgraphs for grouping
 
 ``` mermaid
 graph TD
@@ -538,17 +538,17 @@ graph TD
     B --> C
 ```
 
-### 7. Version Control Your Diagrams
+### 7. Version control your diagrams
 
 Since Mermaid diagrams are text-based, they diff cleanly in Git. Commit diagram changes alongside code changes for a complete history.
 
-### 8. Test Before Deploying
+### 8. Test before deploying
 
-Always preview diagrams locally before pushing to GitHub Pages. Syntax errors will cause the diagram to not render, and there's no error message visible to visitors.
+Always preview diagrams locally before pushing to GitHub Pages. A syntax error stops the diagram from rendering, and visitors don't see an error message.
 
 Use the [Mermaid Live Editor](https://mermaid.live/) to test and debug diagrams quickly.
 
-### 9. Add Fallback Content
+### 9. Add fallback content
 
 For accessibility and SEO, consider adding a `<noscript>` fallback or `alt` text description:
 
@@ -562,7 +562,7 @@ For accessibility and SEO, consider adding a `<noscript>` fallback or `alt` text
 </noscript>
 ```
 
-### 10. Pin the Mermaid Version
+### 10. Pin the Mermaid version
 
 Avoid unexpected breaking changes by pinning to a specific version:
 
@@ -577,24 +577,24 @@ Avoid unexpected breaking changes by pinning to a specific version:
 
 ## FAQs
 
-### Q1: Why isn't my Mermaid diagram rendering on GitHub Pages?
+### Why doesn't a Mermaid diagram render on GitHub Pages?
 
-**A:** GitHub Pages serves static HTML. Unlike GitHub Markdown (which natively renders Mermaid), GitHub Pages requires you to include the Mermaid JavaScript library explicitly. Add the CDN script tag to your HTML file (see [Installing Mermaid — Method 1](#method-1-cdn-simplest--recommended)).
+**A:** GitHub Pages serves static HTML. Unlike GitHub Markdown (which natively renders Mermaid), GitHub Pages requires you to include the Mermaid JavaScript library explicitly. Add the CDN script tag to your HTML file (see [Installing Mermaid—Method 1](#method-1-cdn-simplest-recommended)).
 
 ---
 
-### Q2: Can I use Mermaid in Jekyll-based GitHub Pages?
+### Does Mermaid work with Jekyll-based GitHub Pages?
 
-**A:** Yes! You have two options:
+**A:** Yes. You have two options:
 
 1. Use the `jekyll-mermaid` plugin (see [Method 3](#method-3-jekyll-plugin-for-jekyll-based-github-pages)).
-2. Add the CDN script to your Jekyll layout template (e.g., `_layouts/default.html`).
+2. Add the CDN script to your Jekyll layout template (for example, `_layouts/default.html`).
 
 > **Note:** GitHub Pages only supports a limited set of Jekyll plugins. If using a custom plugin, you may need to build locally and push the `_site` folder, or use GitHub Actions for the build.
 
 ---
 
-### Q3: How do I make diagrams responsive on mobile?
+### How do you make diagrams responsive on mobile?
 
 **A:** Set `useMaxWidth: true` in your Mermaid configuration:
 
@@ -616,7 +616,7 @@ Also add CSS to ensure the container scales:
 
 ---
 
-### Q4: Can I use dark mode with Mermaid?
+### Does Mermaid support dark mode?
 
 **A:** Yes. Use the `dark` theme:
 
@@ -635,7 +635,7 @@ mermaid.initialize({
 
 ---
 
-### Q5: My diagram has a syntax error. How do I debug it?
+### How do you debug a diagram syntax error?
 
 **A:** Use the [Mermaid Live Editor](https://mermaid.live/) to paste your diagram code and see real-time error messages. Common issues include:
 
@@ -646,7 +646,7 @@ mermaid.initialize({
 
 ---
 
-### Q6: Is there a maximum diagram size?
+### Is there a maximum diagram size?
 
 **A:** There's no hard limit, but very large diagrams (100+ nodes) can become slow to render and difficult to read. If your diagram is getting too large:
 
@@ -656,25 +656,25 @@ mermaid.initialize({
 
 ---
 
-### Q7: Can I export Mermaid diagrams as images?
+### Can Mermaid diagrams be exported as images?
 
 **A:** Yes, several options:
 
-1. **Mermaid Live Editor** — Export as SVG or PNG from [mermaid.live](https://mermaid.live/)
-2. **Mermaid CLI** — Install `@mermaid-js/mermaid-cli` and use:
+1. **Mermaid Live Editor**—Export as SVG or PNG from [`mermaid.live`](https://mermaid.live/)
+2. **Mermaid CLI**—Install `@mermaid-js/mermaid-cli` and use:
 
    ```bash
    npm install -g @mermaid-js/mermaid-cli
    mmdc -i input.mmd -o output.svg
    ```
 
-3. **Browser** — Right-click the rendered SVG and save as image
+3. **Browser**—Right-click the rendered SVG and save as image
 
 ---
 
-### Q8: Can I add links/click events to diagram nodes?
+### Can diagram nodes have links or click events?
 
-**A:** Yes! Mermaid supports click events and hyperlinks:
+**A:** Yes. Mermaid supports click events and hyperlinks:
 
 ``` mermaid
 graph TD
@@ -685,7 +685,7 @@ graph TD
 
 ---
 
-### Q9: How do I use Mermaid with Markdown files on GitHub Pages?
+### How do you use Mermaid with Markdown files on GitHub Pages?
 
 **A:** If you're using a Markdown-based static site generator (Jekyll, Hugo, etc.), you can include Mermaid blocks in your `.md` files. Ensure your layout template includes the Mermaid script, then use:
 
@@ -700,7 +700,7 @@ Some generators also support fenced code blocks with post-processing plugins.
 
 ---
 
-### Q10: Does Mermaid support real-time / dynamic data?
+### Does Mermaid support real-time or dynamic data?
 
 **A:** Mermaid renders static diagrams from text definitions. It does not natively support real-time data binding. However, you can dynamically generate Mermaid syntax with JavaScript and call `mermaid.run()` to re-render:
 
@@ -713,7 +713,7 @@ await mermaid.run({ nodes: [diagramDiv] });
 
 ---
 
-## Additional Resources
+## Additional resources
 
 - [Mermaid Official Documentation](https://mermaid.js.org/intro/)
 - [Mermaid Live Editor](https://mermaid.live/)

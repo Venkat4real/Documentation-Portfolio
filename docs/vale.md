@@ -35,6 +35,11 @@ Open a new terminal if needed, then confirm that Vale is available:
 vale --version
 ```
 
+## How to use Vale for grammar checks
+
+Vale Results
+![Vale Results](image-3.png)
+
 ## 2. Open a terminal at the repository root
 
 Vale looks for `.vale.ini` as it checks files. Run the commands from the root of your clone, where that configuration file is located:
@@ -69,7 +74,7 @@ To check one file, pass its path instead:
 vale docs/vale.md
 ```
 
-Vale prints findings with the file name, line and column, a message, and the rule that produced the finding. A finding might look like this:
+Vale prints findings with the filename, line and column, a message, and the rule that produced the finding. A finding might look like this:
 
 ```text
 docs/example.md:12:8: Use 'sign in' instead of 'login'. Google.Words
@@ -101,7 +106,7 @@ git commit -m "docs: describe your change"
 git push
 ```
 
-Replace `docs/your-file.md` with the path to the file you changed. If you work on a branch, push that branch and open or update its pull request. The GitHub Actions Vale check will run there as well.
+Replace `docs/your-file.md` with the path to the file you changed. If you work on a branch, push that branch and open or update its pull request. The GitHub Actions Vale check also runs there.
 
 Pushing a branch does not, by itself, make this Vale workflow run. The workflow runs when a pull request is opened or updated (and can also be started manually). When it runs, the action is configured with `fail_on_error: true`; a failing Vale check appears in the pull request's checks. GitHub can block merging on that failure if the repository requires the check in its branch protection rules.
 

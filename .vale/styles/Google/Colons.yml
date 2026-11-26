@@ -10,4 +10,4 @@ scope: sentence
 # The guide's other exemption, notice labels, is handled by the lookbehinds;
 # headings are already excluded by `scope: sentence`. See issue #20.
 tokens:
-  - '(?<!Note: )(?<!Caution: )(?<!Warning: )(?<!Success: )(?<=:\s)[A-Z]\w+'
+  - '(?<!A: )(?<!Tip: )(?<!Note: )(?<!Caution: )(?<!Warning: )(?<!Success: )(?<=:\s)[A-Z]\w+'

@@ -31,12 +31,12 @@ To update or manage the API documentation, ensure the following are installed on
 
 ## Project structure changes
 The following files were added or modified:
-- `docs/api_reference.html`: The main API documentation page.
-- `docs/index.html`: Updated to include a link to the API reference.
-- `docs/openapi.yaml`: The generated OpenAPI specification (auto-generated).
+- `docs/api_reference.html`: the main API documentation page.
+- `docs/index.html`: updated to include a link to the API reference.
+- `docs/openapi.yaml`: the generated OpenAPI specification (auto-generated).
 - `convert.js`: A custom Node.js script that automates the conversion.
-- `package.json`: Contains project metadata and the update script.
-- `.gitignore`: Configured to ignore `node_modules` and temporary files.
+- `package.json`: contains project metadata and the update script.
+- `.gitignore`: configured to ignore `node_modules` and temporary files.
 
 ## Automation workflow
 Whenever you update the `collection.json` file, follow these steps to refresh the documentation:
@@ -132,6 +132,6 @@ Defines the `convert` command for easy execution.
 ```
 
 ## Troubleshooting
-- **Module not found:** If you see an error about `postman-to-openapi`, run `npm install` in the project root.
-- **Path errors:** Ensure you run commands from the root directory of the `FriedNotes` folder.
-- **Redoc not loading:** Check your browser console (F12) for any CORS or 404 errors related to the `openapi.yaml` file.
+- **Module not found:** if you see an error about `postman-to-openapi`, run `npm install` in the project root.
+- **Path errors:** ensure you run commands from the root directory of the `FriedNotes` folder.
+- **Redoc not loading:** check your browser console (F12) for any CORS or 404 errors related to the `openapi.yaml` file.

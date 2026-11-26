@@ -6,9 +6,9 @@ description: This article displays the future implementations in the document si
 
 ## Migration of the CMS from Jelly to new layout
 
-In upcoming releases, the CMS layout will be migrated to a new layout.
+In upcoming releases, the CMS moves to a new layout.
 
-The new layout will support Notes and a right-side column on every article page to display headings, improving overall readability and navigation.
+The new layout adds support for Notes and a right-side column on every article page that lists the page headings. This improves overall readability and navigation.
 
 Planned date: September
 

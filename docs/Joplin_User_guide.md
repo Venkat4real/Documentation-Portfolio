@@ -4,11 +4,11 @@ title: Joplin User Guide
 description: Learn how to install, create, organize, and sync notes in Joplin.
 ---
 
-## Joplin User Guide
+## Joplin user guide
 
 ## Introduction
 
-Joplin is an open-source note-taking and personal knowledge management application. This guide covers the most important desktop and mobile workflows, including installation on Windows and Android, creating notes, saving notes to the cloud, syncing, and viewing notes online.
+Joplin is an open source note-taking and personal knowledge management app. This guide covers the most important desktop and mobile workflows, including installation on Windows and Android, creating notes, saving notes to the cloud, syncing, and viewing notes online.
 
 ### Install Joplin
 
@@ -18,8 +18,10 @@ Joplin is an open-source note-taking and personal knowledge management applicati
 
 #### Windows installation
 
-- When installing on Windows, you will be prompted to choose whether the app is available for all users or only your account, as shown below.
-- Users can select Anyone who uses the computer (All Users) or only for me (Admin name).
+- When installing on Windows, you're prompted to choose whether the app is available for all users or only your account, as shown below.
+<!-- vale Google.FirstPerson = NO -->
+- Select **Anyone who uses this computer (all users)** or **Only for me** (your account only).
+<!-- vale Google.FirstPerson = YES -->
 
  <img src="./assets/joplin-windows-installer.png" alt="Joplin Windows installer user selection" width="600" />
 
@@ -30,9 +32,9 @@ Joplin is an open-source note-taking and personal knowledge management applicati
 
 <img src="./assets/joplin-windows-installer-completed.png" alt="Joplin Windows installer completed" width="600" />
 
-### Welcome screen (Dashboard)
+### Welcome screen (dashboard)
 
-- When Joplin opens for the first time, you will see a welcome screen with some example notes. Users can refer to the information to learn more about Joplin.
+- When Joplin opens for the first time, you see a welcome screen with some example notes. Users can refer to the information to learn more about Joplin.
 
 <img src="./assets/joplin-windows-installer-welcome-screen.png" alt="Joplin welcome screen" width="600" />
 
@@ -80,13 +82,13 @@ Joplin uses Markdown for formatting notes. Common syntax includes:
 - Add attachments with **Insert > Attach file** or drag files directly into a note.
 - Attachments can include images, PDFs, and documents.
 
-### Save & Sync
+### Save & sync
 
 - Use **Ctrl+S** to save the current note.
 
 The following screen shows the sync options available in Joplin:
 
-- **Joplin Cloud**: The native, fully integrated sync service optimized for notes and Joplin-specific features. Click [Joplin](https://joplinapp.org/plans/) to learn more about Joplin Cloud.
+- **Joplin Cloud**: the native, fully integrated sync service optimized for notes and Joplin-specific features. Click [Joplin](https://joplinapp.org/plans/) to learn more about Joplin Cloud.
 - **Dropbox**: a general cloud storage provider that syncs your Joplin note files across devices.
 - **OneDrive**: Microsoft’s cloud storage service, also used to sync Joplin note files between devices.
 
@@ -113,7 +115,7 @@ The following screen shows the sync options available in Joplin:
 
 <img src="./assets/joplin-windows-Onedrive-sync-success2.png" alt="OneDrive sync success confirmation" width="600" />
 
-## Syncing Notes
+## Syncing notes
 
 ### Configure sync
 

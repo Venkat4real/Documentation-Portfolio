@@ -4,7 +4,7 @@ title: Release Notes
 description: Learn about the latest product features, improvements, bug fixes, and documentation updates.
 ---
 
-# Release Notes
+# Release notes
 
 Stay up to date with the latest product features, improvements, bug fixes, and documentation updates.
 
@@ -12,7 +12,7 @@ Stay up to date with the latest product features, improvements, bug fixes, and d
 
 ---
 
-## Release Notes 1.1
+## Release notes 1.1
 
 **Release date:** August 3, 2026
 

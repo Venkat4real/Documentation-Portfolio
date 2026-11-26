@@ -166,7 +166,7 @@ function formatWeekRange() {
   const since = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
   const startDate = since.toISOString().slice(0, 10);
   const endDate = now.toISOString().slice(0, 10);
-  return `Week of ${startDate} to ${endDate}`;
+  return `week of ${startDate} to ${endDate}`;
 }
 
 async function runWeeklyMode() {
@@ -200,7 +200,7 @@ async function runWeeklyMode() {
   }
 
   const dateLabel = formatWeekRange();
-  const newSection = `## Release Update - ${dateLabel}\n\n${autoSectionContent}\n\n`;
+  const newSection = `## Release update - ${dateLabel}\n\n${autoSectionContent}\n\n`;
   const resetAutoSection = `${marker}\n- This section receives automated updates\n\n`;
   
   const updated = content.slice(0, markerIndex) + resetAutoSection + newSection + restContent;

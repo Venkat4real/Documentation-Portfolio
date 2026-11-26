@@ -25,7 +25,7 @@ A guide that was correct at release slowly drifts away from the product. Keeping
 
 ## The test case
 
-I wanted to see whether an AI could test a user guide for me. I already had a [user guide](https://venkat4real.github.io/Documentation-Portfolio/Joplin_User_guide.html) for [Joplin](https://joplinapp.org/), an open-source note-taking app, so I asked Claude to read the guide and verify it against the current app.
+I wanted to see whether an AI could test a user guide for me. I already had a [user guide](https://venkat4real.github.io/Documentation-Portfolio/Joplin_User_guide.html) for [Joplin](https://joplinapp.org/), an open source note-taking app, so I asked Claude to read the guide and verify it against the current app.
 
 > **Note:** The Joplin user guide is a work in progress and is not complete yet.
 
@@ -39,7 +39,7 @@ This is only a pilot.
 
 1. **Scope.** I set the scope (one section, two screenshots), the branch name, privacy rules, and limits: no push, no sign-ins, no settings changes.
 2. **Access.** Claude turned on Computer use for the Joplin app and connected the repo folder. The OneDrive copy of the repo was confirmed as the right folder.
-3. **Read the guide.** Claude read the section, the two old screenshots and the Vale config.
+3. **Read the guide.** Claude read the section, the two old screenshots, and the Vale config.
 4. **Test in Joplin.** Claude dismissed an update prompt, clicked New note, and typed a neutral "Meeting notes" sample.
 5. **Capture.** Windows key + Print Screen could not be sent, so Claude used its own screen capture for both screens.
 6. **Crop and redact.** Both images were cropped to the Joplin window, a personal note title was blurred, and the PNGs replaced the old files.

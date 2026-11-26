@@ -11,15 +11,15 @@ description: A guide for building and automating API documentation in the Fried 
 
 ## Table of contents
 
-- [Why Run an LLM Locally](#why-run-an-llm-locally)
+- [Why run an LLM locally](#why-run-an-llm-locally)
 - [Prerequisites](#prerequisites)
-- [Step 1: Install Ollama](#step-1-install-Ollama)
-- [Step 2: Pull a Model](#step-2-pull-a-model)
-- [Step 3: Verify It Works](#step-3-verify-it-works)
-- [Step 4: Feed It Files, Not Just Chat](#step-4-feed-it-files-not-just-chat)
-- [Using the DDLC Stages from the Terminal](#using-the-ddlc-stages-from-the-terminal)
-- [Scripting It: A Simple Review Pipeline](#scripting-it-a-simple-review-pipeline)
-- [Choosing a Model](#choosing-a-model)
+- [Step 1: install Ollama](#step-1-install-ollama)
+- [Step 2: pull a model](#step-2-pull-a-model)
+- [Step 3: verify it works](#step-3-verify-it-works)
+- [Step 4: feed it files, not just chat](#step-4-feed-it-files-not-just-chat)
+- [Using the DDLC stages from the terminal](#using-the-ddlc-stages-from-the-terminal)
+- [Scripting it: a simple review pipeline](#scripting-it-a-simple-review-pipeline)
+- [Choosing a model](#choosing-a-model)
 - [Local vs. hosted: when to use each](#local-vs-hosted-when-to-use-each)
 - [Troubleshooting](#troubleshooting)
 
@@ -55,7 +55,7 @@ curl -fsSL https://Ollama.com/install.sh | sh
 ```
 
 **Windows:**
-Download the installer from [Ollama.com/download](https://Ollama.com/download) and run it—this adds the `Ollama` command to your PATH automatically.
+download the installer from [Ollama.com/download](https://Ollama.com/download) and run it—this adds the `Ollama` command to your PATH automatically.
 
 **Verify the install:**
 ```bash
@@ -67,7 +67,7 @@ On Linux, Ollama typically runs as a background service after install. On macOS/
 
 ---
 
-## Step 2: Pull a Model
+## Step 2: pull a model
 
 Ollama's library includes general-purpose and coding-focused models. For technical writing work, a solid general-purpose starting point:
 
@@ -89,7 +89,7 @@ Ollama list
 
 ---
 
-## Step 3: Verify It Works
+## Step 3: verify it works
 
 Start an interactive session:
 ```bash
@@ -105,7 +105,7 @@ echo "Summarize the purpose of a REST API rate limiter in two sentences." | Olla
 
 ---
 
-## Step 4: Feed it files, not just chat
+## Step 4: feed it files, not just chat
 
 The real value for documentation work is piping actual files into the model rather than typing prompts by hand. A few patterns:
 
@@ -229,8 +229,8 @@ A practical split many writers land on: run the mechanical, high-volume stages (
 
 - **`Ollama: command not found`** —the install didn't add it to your PATH. On Linux it typically installs to `/usr/local/bin`; on macOS, `/usr/local/bin` or `/opt/homebrew/bin`. Run `which Ollama` to check, or add the directory to your shell profile (`~/.zshrc`, `~/.bashrc`).
 - **Model runs very slowly / falls back to CPU**—run `Ollama ps` and check the `PROCESSOR` column. If it's not 100% GPU, the model likely doesn't fit in your available VRAM; try a smaller model size (for example, `:3b` instead of `:8b`).
-- **Ran out of disk space mid-download** — models are large; check free space with `du -sh ~/.Ollama/models` and remove unused models with `Ollama rm <model-name>`.
-- **Want it accessible to a script or another app rather than typed interactively** — run `Ollama serve` (usually automatic) and call the local API directly:
+- **Ran out of disk space mid-download**—models are large; check free space with `du -sh ~/.Ollama/models` and remove unused models with `Ollama rm <model-name>`.
+- **Want it accessible to a script or another app rather than typed interactively**—run `Ollama serve` (usually automatic) and call the local API directly:
   ```bash
   curl http://localhost:11434/api/generate -d '{
     "model": "qwen3",
@@ -241,4 +241,4 @@ A practical split many writers land on: run the mechanical, high-volume stages (
 
 ---
 
-*Suggested location in a repo: `/docs/contributing/local-llm-terminal-setup.md`, linked from [ai-agents-for-technical-writers.md](./ai-agents-for-technical-writers.md) and [prompt-library-for-technical-writers.md](./prompt-library-for-technical-writers.md).*
+*Suggested location in a repo: `/docs/contributing/local-llm-terminal-setup.md`, linked from [`ai-agents-for-technical-writers.md`](./ai-agents-for-technical-writers.md) and [prompt-library-for-technical-writers.md](./prompt-library-for-technical-writers.md).*

@@ -11,16 +11,16 @@ description: A guide for building and automating API documentation in the Fried 
 
 ## Table of contents
 
--[Why Map Prompts to the DDLC](#why-map-prompts-to-the-ddlc)
--[The DDLC at a Glance](#the-ddlc-at-a-glance)
--[Stage 1: Planning & Research](#stage-1-planning--research)
--[Stage 2: Drafting](#stage-2-drafting)
--[Stage 3: Self-Review](#stage-3-self-review)
--[Stage 4: QA / BA Review](#stage-4-qa--ba-review)
--[Stage 5: Technical/Peer Review](#stage-5-technicalpeer-review)
--[Stage 6: Publish & Maintain](#stage-6-publish--maintain)
--[Prompt Design Principles](#prompt-design-principles)
--[Quick-Reference Table](#quick-reference-table)
+- [Why map prompts to the DDLC](#why-map-prompts-to-the-ddlc)
+- [The DDLC at a glance](#the-ddlc-at-a-glance)
+- [Stage 1: planning and research](#stage-1-planning-and-research)
+- [Stage 2: drafting](#stage-2-drafting)
+- [Stage 3: self-review](#stage-3-self-review)
+- [Stage 4: QA / BA review](#stage-4-qa--ba-review)
+- [Stage 5: technical/peer review](#stage-5-technicalpeer-review)
+- [Stage 6: publish and maintain](#stage-6-publish-and-maintain)
+- [Prompt design principles](#prompt-design-principles)
+- [Quick-reference table](#quick-reference-table)
 
 ---
 
@@ -40,14 +40,14 @@ Plan → Draft → Self-Review → QA/BA Review → Technical/Peer Review → Pu
 ```
 
 Each stage below includes:
--**Purpose** — what this stage is for
--**AI's role** — the persona it should adopt
--**Example prompt** — copy-paste starting point
--**What to watch for** — where the output still needs a human check
+- **Purpose**—what this stage is for
+- **AI's role**—the persona it should adopt
+- **Example prompt**—copy-paste starting point
+- **What to watch for**—where the output still needs a human check
 
 ---
 
-## Stage 1: Planning and research
+## Stage 1: planning and research
 
 **Purpose:** turn a rough brief, ticket, or source artifact into a scoped outline before any prose is written.
 
@@ -60,7 +60,7 @@ artifact (an API spec, code diff, or feature ticket). Based on it:
 
 1. Propose a topic type: concept, task, or reference (per the Diátaxis model).
 2. Propose an outline with H2-level headings only.
-3. List any information gaps — things you'd need from an engineer or PM
+3. List any information gaps—things you'd need from an engineer or PM
    to write this accurately, that aren't in the source material.
 4. Do not write any prose yet. Outline and gap list only.
 
@@ -72,7 +72,7 @@ Source material:
 
 ---
 
-## Stage 2: Drafting
+## Stage 2: drafting
 
 **Purpose:** generate a first-pass draft from an approved outline and verified source material.
 
@@ -108,9 +108,9 @@ Glossary:
 
 ---
 
-## Stage 3: Self-review
+## Stage 3: self-review
 
-**Purpose:** Have the AI critique its own (or your own) draft before it goes to a human reviewer, catching the cheap, mechanical issues so human review time is spent on substance.
+**Purpose:** have the AI critique its own (or your own) draft before it goes to a human reviewer, catching the cheap, mechanical issues so human review time is spent on substance.
 
 **AI's role:** your own harshest editor—style and structure only, not a technical authority.
 
@@ -189,7 +189,7 @@ Draft:
 
 ---
 
-## Stage 5: Technical/peer review
+## Stage 5: technical/peer review
 
 **Purpose:** a close, adversarial read for factual accuracy and completeness—the step immediately before a subject-matter expert's review, meant to reduce the number of round trips with a busy engineer.
 
@@ -223,9 +223,9 @@ Source material:
 
 ---
 
-## Stage 6: Publish and maintain
+## Stage 6: publish and maintain
 
-**Purpose:** Catch drift between published docs and the current state of the product, and keep release notes and changelogs current.
+**Purpose:** catch drift between published docs and the current state of the product, and keep release notes and changelogs current.
 
 **AI's role:** auditor / diff-summarizer.
 
@@ -257,18 +257,18 @@ Merged PRs:
 [paste PR titles + descriptions, or a diff]
 ```
 
-**What to watch for:** drift-check prompts are only as good as the "current source of truth" you provide—pull it live from the actual system, not from memory or an old snapshot.
+**What to watch for:** drift-check prompts are only as good as the "current source of truth" you provide—pull it live from the actual system rather than from memory or an old snapshot.
 
 ---
 
 ## Prompt design principles
 
-A few patterns worth carrying across every stage above:
+A few patterns worth carrying across every stage:
 
 1. **One role per prompt.** Don't ask the same prompt to draft and review—the model tends to under-critique work it just produced in the same context. Separate the persona clearly, ideally in separate sessions.
-2. **Forbid guessing, explicitly.** Every prompt above includes an instruction to flag gaps rather than fill them—this single line does more to reduce fabrication than almost anything else.
+2. **Forbid guessing, explicitly.** Every prompt in this library includes an instruction to flag gaps rather than fill them—this single line does more to reduce fabrication than almost anything else.
 3. **Constrain output format.** Asking for a structured list of issues (not a rewritten draft) at review stages keeps the AI from silently making decisions that should be yours.
-4. **Attach the actual source, every time.** Prompts that rely on the model's background knowledge of a product/API will drift from reality; prompts that require it to cite the attached source stay grounded.
+4. **Attach the actual source, every time.** Prompts that rely on the model's background knowledge of a product/API drift from reality; prompts that require it to cite the attached source stay grounded.
 5. **Scope the ask.** "Only check the Troubleshooting section" produces a more useful result than "review this doc," especially for long topics.
 
 ---
@@ -286,4 +286,4 @@ A few patterns worth carrying across every stage above:
 
 ---
 
-*Suggested location in a repo: `/docs/contributing/prompt-library-for-technical-writing.md`, linked from [ai-agents-for-technical-writers.md](./ai-agents-for-technical-writers.md).*
+*Suggested location in a repo: `/docs/contributing/prompt-library-for-technical-writing.md`, linked from [`ai-agents-for-technical-writers.md`](./ai-agents-for-technical-writers.md).*
