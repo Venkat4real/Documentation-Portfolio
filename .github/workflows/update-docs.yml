@@ -54,6 +54,9 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      - name: Build search index
+        run: npm run search:index
+
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -23,6 +23,21 @@ This hybrid approach ensures that the documentation is not only precise but also
 
 ---
 
+## 🔍 Site search
+
+The documentation site uses [Pagefind](https://pagefind.app/) for search. Pagefind indexes the built HTML after the Jekyll build, so every new page becomes searchable without extra configuration. The deploy workflow runs `npm run search:index` after `jekyll build`.
+
+To preview the site with search on your computer, run:
+
+```bash
+npm install
+npm run preview
+```
+
+Then open `http://localhost:1414`. A plain `jekyll serve` does not build the search index, so the search box stays hidden there.
+
+---
+
 ## 📈 Continuous Improvement
 
 I follow a disciplined daily routine to keep this repository sharp and relevant:

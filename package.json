@@ -2,9 +2,14 @@
   "name": "friednotes-docs",
   "version": "1.0.0",
   "scripts": {
-    "convert": "node convert.js"
+    "convert": "node convert.js",
+    "search:index": "pagefind --site _site",
+    "preview": "bundle exec jekyll build --source docs --destination _site --baseurl \"\" && pagefind --site _site --serve"
   },
   "dependencies": {
     "postman-to-openapi": "^1.7.3"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
   }
 }

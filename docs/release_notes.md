@@ -12,6 +12,16 @@ Stay up to date with the latest product features, improvements, bug fixes, and d
 
 ---
 
+## Release notes 1.2
+
+**Release date:** November 26, 2026
+
+### 🔍 Search
+
+- Added site-wide search. Use the search box in the header to find any guide, section, or release note. Results show a short excerpt and link straight to the matching section.
+
+---
+
 ## Release notes 1.1
 
 **Release date:** August 3, 2026

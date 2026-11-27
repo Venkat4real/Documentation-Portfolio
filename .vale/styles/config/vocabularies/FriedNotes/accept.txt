@@ -47,3 +47,5 @@ Edu
 Gemfile
 [Aa]gentic
 Atlassian
+Pagefind
+November

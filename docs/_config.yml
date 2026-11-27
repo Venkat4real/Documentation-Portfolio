@@ -20,5 +20,9 @@ defaults:
     values:
       layout: docs
 
+# Keep the Pagefind search index (built after Jekyll) when `jekyll serve` rebuilds _site.
+keep_files:
+  - pagefind
+
 exclude:
   - readme.md

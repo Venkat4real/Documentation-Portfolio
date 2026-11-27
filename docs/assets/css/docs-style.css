@@ -664,3 +664,66 @@ a:hover {
     padding: 24px 20px;
   }
 }
+/* Site search (Pagefind UI) */
+.docs-search {
+  --pagefind-ui-scale: 0.8;
+  --pagefind-ui-primary: #2563eb;
+  --pagefind-ui-text: #1f2937;
+  --pagefind-ui-background: #ffffff;
+  --pagefind-ui-border: #dbe5f1;
+  --pagefind-ui-tag: #eff6ff;
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 12px;
+  --pagefind-ui-font: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  position: relative;
+  flex: 1 1 320px;
+  max-width: 420px;
+  z-index: 20;
+}
+
+.docs-search .pagefind-ui__search-input:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* Show results as a panel under the search box instead of pushing the page down. */
+.docs-search .pagefind-ui__drawer:not(.pagefind-ui__hidden) {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: min(560px, calc(100vw - 40px));
+  max-height: 70vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 4px 20px 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+
+.docs-search.is-closed .pagefind-ui__drawer {
+  display: none;
+}
+
+.docs-search .pagefind-ui__result-link {
+  color: #2563eb;
+}
+
+@media (max-width: 640px) {
+  .docs-header {
+    flex-wrap: wrap;
+  }
+
+  .docs-search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .docs-search .pagefind-ui__drawer:not(.pagefind-ui__hidden) {
+    left: 0;
+    right: auto;
+    width: 100%;
+  }
+}

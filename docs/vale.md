@@ -1,12 +1,14 @@
 ---
 layout: docs
-title: Run Vale Before Pushing Documentation to GitHub
-description: Install Vale, lint documentation locally, and resolve checks before merging a pull request.
+title: Vale 
+description:
 category: Documentation tools
 ---
 Vale is a command-line prose linter. It checks writing against style rules. Use it while editing documentation to catch style and terminology issues before you commit and push your changes.
 
 Vale is configurable, so its results depend on the rules enabled by each repository. It can flag grammar and style patterns, but it does not replace a human review or guarantee that every sentence is correct.
+
+> **Note:** For more information, see the [Vale documentation](https://docs.vale.sh/).
 
 ## How this repository uses Vale
 

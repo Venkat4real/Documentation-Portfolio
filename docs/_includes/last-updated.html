@@ -1,4 +1,4 @@
-<div class="last-updated">
+<div class="last-updated" data-pagefind-ignore>
   {% assign updated_at = page.last_modified_at | default: site.time %}
   <small>Last updated: <time datetime="{{ updated_at | date_to_xmlschema }}">{{ updated_at | date: '%B %d, %Y' }}</time></small>
 </div>
