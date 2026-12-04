@@ -46,4 +46,106 @@ home: true
 
     <article class="feature-card">
       <p class="feature-type">User guides</p>
-      <h3><a href="{{ '/Joplin_User_guide.html' | relative_url
+      <h3><a href="{{ '/Joplin_User_guide.html' | relative_url }}">End-user guides</a></h3>
+      <p>Task-based guides that walk new users from installation to everyday tasks, with annotated screenshots: the <a href="{{ '/Joplin_User_guide.html' | relative_url }}">Joplin desktop guide</a>, the <a href="{{ '/Joplin_Mobile_User_Guide.html' | relative_url }}">Joplin mobile guide</a> and a <a href="{{ '/Mermaid_User_Guide.html' | relative_url }}">Mermaid diagrams guide</a>.</p>
+      <p class="feature-audience"><strong>For:</strong> end users new to the product</p>
+      <ul class="feature-tags" aria-label="Skills shown">
+        <li>Task-based writing</li><li>Information architecture</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <p class="feature-type">Open source</p>
+      <h3><a href="{{ '/opensource_contributions.html' | relative_url }}">Open-source contributions</a></h3>
+      <p>Fixes to IBM Quantum learning content in the <a href="https://github.com/Qiskit/documentation">Qiskit documentation</a> repo, and a Getting Started template for <a href="https://k-dash.github.io/nblm-rs/rust/getting-started/">nblm-rs</a>, a Rust SDK.</p>
+      <p class="feature-audience"><strong>For:</strong> developer communities</p>
+      <ul class="feature-tags" aria-label="Skills shown">
+        <li>Git and pull requests</li><li>Review cycles</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <p class="feature-type">Blog</p>
+      <h3><a href="{{ '/blog/index.html' | relative_url }}">Testing a user guide with Claude Desktop</a></h3>
+      <p>A pilot where an AI agent tested a section of the Joplin guide against the real app, fixed the steps, replaced the screenshots and passed Vale. Includes the cost and the limits I hit.</p>
+      <p class="feature-audience"><strong>For:</strong> docs teams evaluating AI for doc maintenance</p>
+      <ul class="feature-tags" aria-label="Skills shown">
+        <li>AI agents</li><li>Doc testing</li><li>Docs-as-code</li>
+      </ul>
+    </article>
+
+    <article class="feature-card">
+      <p class="feature-type">Case study</p>
+      <h3><a href="#how-built">Docs-as-code pipeline for this site</a></h3>
+      <p>I built the publishing pipeline behind this site: Vale linting on every pull request, a GitHub Actions workflow that writes <a href="{{ '/AI_automation/automated-releasenotes.html' | relative_url }}">release notes from merged pull requests</a>, and Pagefind search.</p>
+      <p class="feature-audience"><strong>For:</strong> teams moving docs into Git</p>
+      <ul class="feature-tags" aria-label="Skills shown">
+        <li>GitHub Actions</li><li>Vale</li><li>Jekyll</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="how-built">
+  <h2 id="how-built">How this site is built</h2>
+  <p class="home-section-intro">The site is itself a docs-as-code sample. Every change goes through the same pipeline.</p>
+
+  <ol class="pipeline">
+    <li>
+      <span class="pipeline-step">Write</span>
+      <p>Markdown pages in Git, built with Jekyll and hosted on GitHub Pages.</p>
+    </li>
+    <li>
+      <span class="pipeline-step">Lint</span>
+      <p>A <a href="{{ '/vale.html' | relative_url }}">Vale grammar check</a> runs on every pull request against the Google style rules.</p>
+    </li>
+    <li>
+      <span class="pipeline-step">Release</span>
+      <p>A GitHub Actions workflow writes <a href="{{ '/internal_release_notes.html' | relative_url }}">internal release notes</a> from merged pull requests and a weekly summary.</p>
+    </li>
+    <li>
+      <span class="pipeline-step">Publish</span>
+      <p>Each page shows a last-updated date from Git history, so readers can see how fresh it is.</p>
+    </li>
+  </ol>
+  <p class="home-section-intro home-source">See the source: <a href="https://github.com/venkat4real/documentation-portfolio/tree/main/.github/workflows">workflow files</a> · <a href="https://github.com/venkat4real/documentation-portfolio/blob/main/.github/scripts/update-release-notes.js">release notes script</a> · <a href="https://github.com/venkat4real/documentation-portfolio/blob/main/.vale.ini">Vale configuration</a></p>
+</section>
+
+<section class="home-section" aria-labelledby="experience">
+  <h2 id="experience">Experience</h2>
+  <div class="experience-list">
+    <div class="experience-item">
+      <h3>Technical Writer · Grasko Solutions</h3>
+      <p class="experience-meta">Aug 2024 – present · Bengaluru</p>
+      <ul>
+        <li>Write and maintain user guides for a cloud-based US healthcare SaaS product: electronic health records for clinical agencies.</li>
+        <li>Review teammates' articles before publishing and train new writers on the team's house style and tools.</li>
+        <li>Started the team's use of AI for documentation. I fact-check all AI output and validate it with subject matter experts before it ships.</li>
+        <li>Work with engineering and product teams to document new features, tracked in Jira and Confluence.</li>
+      </ul>
+    </div>
+    <div class="experience-item">
+      <h3>Technical Writer and Illustrator · Capgemini (client: ASML)</h3>
+      <p class="experience-meta">May 2022 – Jun 2024 · Bengaluru</p>
+      <ul>
+        <li>Wrote assembly, maintenance and service procedures for ASML DUV lithography systems used in semiconductor manufacturing.</li>
+        <li>Authored structured DITA/XML topics in Arbortext and SDL Tridion CCMS, designed for reuse and consistent terminology across procedures.</li>
+        <li>Created technical illustrations from engineering data in Teamcenter and NX.</li>
+        <li>Peer-reviewed procedures for accuracy and compliance with client standards; recognized by the client for consistent quality.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="home-note">Client samples are under NDA. I'm happy to walk through that work in an interview.</p>
+</section>
+
+<section class="home-contact" aria-labelledby="contact">
+  <h2 id="contact">Let's talk</h2>
+  <p>Looking for a technical writer who's comfortable with both hardware and developer docs? Get in touch.</p>
+  <div class="home-actions">
+    <a class="btn btn-primary" href="mailto:maragonivenkatsai@gmail.com">Email me</a>
+    <a class="btn btn-secondary" href="https://github.com/venkat4real">GitHub</a>
+    <a class="btn btn-secondary" href="https://www.linkedin.com/in/maragonivenkatsai">LinkedIn</a>
+    <a class="btn btn-secondary" href="{{ '/assets/Venkatsai_Maragoni.pdf' | relative_url }}">Résumé (PDF)</a>
+  </div>
+</section>
