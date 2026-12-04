@@ -586,7 +586,7 @@ a:hover {
   margin: 0;
 }
 
-.docs-content .home-note {
+.docs-content .experience-item .experience-meta {   margin: 0 0 8px;   font-size: 0.9rem;   color: #6b7280; }  .docs-content .experience-item ul {   margin: 0;   padding-left: 1.2rem; }  .docs-content .experience-item li {   margin-bottom: 4px; }
   margin-top: 1rem;
   font-size: 0.9rem;
   color: #6b7280;
@@ -726,4 +726,7 @@ a:hover {
     right: auto;
     width: 100%;
   }
+}
+.docs-content .home-source {
+  margin-top: 20px;
 }
