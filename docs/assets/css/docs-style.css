@@ -585,9 +585,26 @@ a:hover {
 .docs-content .experience-item p {
   margin: 0;
 }
+.docs-content .experience-item .experience-meta {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
 
-.docs-content .experience-item .experience-meta {   margin: 0 0 8px;   font-size: 0.9rem;   color: #6b7280; }  .docs-content .experience-item ul {   margin: 0;   padding-left: 1.2rem; }  .docs-content .experience-item li {   margin-bottom: 4px; }
-  margin-top: 1rem;
+.docs-content .experience-item ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.docs-content .experience-item li {
+  margin-bottom: 4px;
+}
+
+.docs-content .home-note {
+}
+
+
+margin-top: 1rem;{
   font-size: 0.9rem;
   color: #6b7280;
   font-style: italic;
