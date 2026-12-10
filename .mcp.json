@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fried-notes-cms": {
+      "command": "node",
+      "args": ["mcp-server/server.js"]
+    }
+  }
+}
