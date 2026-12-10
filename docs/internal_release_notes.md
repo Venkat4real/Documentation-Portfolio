@@ -9,8 +9,7 @@ description: Stay up to date with the latest product updates, releases, and feat
 > Every Tuesday, the current week's updates are grouped into a weekly release section.
 
 ## Auto-generated release notes
-- This section receives automated updates
-
+- **[#41](https://github.com/Venkat4real/Documentation-Portfolio/pull/41)** - Implementation of MCP Server *by @Venkat4real, merged 2026-12-10.*
 ## Release update - week of 2026-10-20 to 2026-10-27
 
 - **[#40](https://github.com/Venkat4real/Documentation-Portfolio/pull/40)** - Joplin pilot *by @Venkat4real, merged 2026-10-21.* - [View article: blog](https://github.com/Venkat4real/Documentation-Portfolio/blob/main/docs/blog.md)
